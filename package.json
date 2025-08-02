@@ -1,0 +1,23 @@
+{
+  "name": "contractor-website",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@azure/identity": "^4.10.2",
+    "@microsoft/microsoft-graph-client": "^3.0.7",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "isomorphic-fetch": "^3.0.0",
+    "nodemailer": "^7.0.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
